@@ -30,6 +30,21 @@
         font-size: 12px;
         font-weight: bold;
       }
+      .emergency-button {
+        margin-top: 24px; /* 和 .ok 相同的上边距，保持一致 */
+        background: rgba(239, 68, 68, 0.1); /* 红色背景 */
+        color: #f87171; /* 稍亮的红色文本 */
+        padding: 12px 24px; /* 增加左右内边距，更像按钮 */
+        border-radius: 12px;
+        font-size: 14px; /* 稍大一点的字体 */
+        font-weight: bold;
+        border: none; /* 移除默认按钮边框 */
+        cursor: pointer; /* 鼠标悬停时显示手型指针 */
+        transition: background 0.3s ease; /* 添加过渡效果 */
+      }
+      .emergency-button:hover {
+        background: rgba(239, 68, 68, 0.2); /* 鼠标悬停时背景变深 */
+      }
     </style>
   </head>
   <body>
@@ -39,6 +54,7 @@
         Application Architecture Ready
       </p>
       <div class="ok">校验通过：准备进入物理云端交付</div>
+      <button class="emergency-button">应急处理</button>
     </div>
   </body>
 </html>
